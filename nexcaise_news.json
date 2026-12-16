@@ -1,0 +1,21 @@
+{
+  "icon": "https://raw.githubusercontent.com/NexCaise/MinsaNews/main/nexcaise_news_icon.png",
+  "sendToInbox": true,
+  "sendToAnnouncement": true,
+  "news": {
+    "id": "6b1c9a0e-3f52-4d7a-9c41-2e8f5a7d0b13",
+    "template": "ContentListNoCTA",
+    "header": "Welcome to NexCaise News",
+    "body": "News from the NexCaise team now shows up right inside Minecraft. Thanks for using Minsa!",
+    "sender": "NexCaise",
+    "images": {
+      "Primary": {
+        "id": "0d5b1e7a-8c34-4f6b-a2d9-7e1c3b5f9a20",
+        "url": "https://raw.githubusercontent.com/NexCaise/MinsaNews/main/news_banner.png"
+      }
+    },
+    "buttons": {
+      "Dismiss": { "text": "Dismiss", "action": "Dismiss", "link": "", "description": "" }
+    }
+  }
+}
