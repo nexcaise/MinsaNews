@@ -5,7 +5,7 @@
   "news": {
     "id": "4cb1b37f-403a-44cd-a118-60658d11ae49",
     "template": "ContentListNoCTA",
-    "header": "UPDATE 3.15.0: Farm Commodity Exchange",
+    "header": "7TOGKSMP -- UPDATE 3.15.0: Farm Commodity Exchange",
     "body": "The server restarts today at 17:00 WIB (about 1-2 minutes) for a big farming update.\n\nBASE HARVEST PRICES UP ~3x\nWheat & Carrot: $4 -> $12\nPotato & Beetroot: $2 -> $8\nPumpkin: $4 -> $14\nNether Wart: $5 -> $15\nCocoa: $3 -> $10\nHoney Bottle: $10 -> $30\nMelon & Sugarcane: $1 -> $4\nBamboo: $0.50 -> $2\nNewly sellable: beetroot, cocoa, bamboo, honey bottle.\n\nSTOCK-LIKE PRICES, BUT STABLE\nPrices move with the market. Selling a little won't crash the price, and prices never fall below 60% of the base price.\n\nRANDOM EVENTS: ROYAL DEMAND\nEvery 1-2 hours the kingdom buys a crop for 25-60 minutes: Royal Demand (up to +60%), Royal Export (2 commodities, up to +45%), Grand Harvest Festival (3 commodities, up to +35%). Sometimes the Royal Warehouse is full and prices drop for a while. Watch [MARKET NEWS] in chat!\n\nCOMING SOON: FARM IPO EVENT\nFarm prices x1.4-1.8 plus the Juragan Tani (Farm Tycoon) rank.\n\nCOMMANDS\n/sell - Farm Commodity Exchange\n/bursa - market info & events\n/update - update details\nLive chart: https://7togkmc.my.id/bursa\n\nTip: keep your harvest and sell after the update to get the new prices!\n\nIP: 7togkmc.my.id | Port: 19132",
     "sender": "NexCaise",
     "images": {
