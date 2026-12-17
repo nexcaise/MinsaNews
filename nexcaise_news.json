@@ -3,19 +3,128 @@
   "sendToInbox": true,
   "sendToAnnouncement": true,
   "news": {
-    "id": "6b1c9a0e-3f52-4d7a-9c41-2e8f5a7d0b13",
+    "id": "4cb1b37f-403a-44cd-a118-60658d11ae49",
     "template": "ContentListNoCTA",
-    "header": "Welcome to NexCaise News",
-    "body": "News from the NexCaise team now shows up right inside Minecraft. Thanks for using Minsa!",
+    "header": "UPDATE 3.15.0: Farm Commodity Exchange",
+    "body": "The server restarts today at 17:00 WIB (about 1-2 minutes) for a big farming update.\n\nBASE HARVEST PRICES UP ~3x\nWheat & Carrot: $4 -> $12\nPotato & Beetroot: $2 -> $8\nPumpkin: $4 -> $14\nNether Wart: $5 -> $15\nCocoa: $3 -> $10\nHoney Bottle: $10 -> $30\nMelon & Sugarcane: $1 -> $4\nBamboo: $0.50 -> $2\nNewly sellable: beetroot, cocoa, bamboo, honey bottle.\n\nSTOCK-LIKE PRICES, BUT STABLE\nPrices move with the market. Selling a little won't crash the price, and prices never fall below 60% of the base price.\n\nRANDOM EVENTS: ROYAL DEMAND\nEvery 1-2 hours the kingdom buys a crop for 25-60 minutes: Royal Demand (up to +60%), Royal Export (2 commodities, up to +45%), Grand Harvest Festival (3 commodities, up to +35%). Sometimes the Royal Warehouse is full and prices drop for a while. Watch [MARKET NEWS] in chat!\n\nCOMING SOON: FARM IPO EVENT\nFarm prices x1.4-1.8 plus the Juragan Tani (Farm Tycoon) rank.\n\nCOMMANDS\n/sell - Farm Commodity Exchange\n/bursa - market info & events\n/update - update details\nLive chart: https://7togkmc.my.id/bursa\n\nTip: keep your harvest and sell after the update to get the new prices!\n\nIP: 7togkmc.my.id | Port: 19132",
     "sender": "NexCaise",
     "images": {
       "Primary": {
-        "id": "0d5b1e7a-8c34-4f6b-a2d9-7e1c3b5f9a20",
-        "url": "https://raw.githubusercontent.com/NexCaise/MinsaNews/main/news_banner.png"
+        "id": "508c1b93-95e1-4a53-bf69-b178525484ac",
+        "url": "https://raw.githubusercontent.com/NexCaise/MinsaNews/main/3.15.0/banner_3.15.0.png"
       }
     },
     "buttons": {
-      "Dismiss": { "text": "Dismiss", "action": "Dismiss", "link": "", "description": "" }
-    }
+      "Dismiss": {
+        "text": "Dismiss",
+        "action": "Dismiss",
+        "link": "",
+        "description": ""
+      }
+    },
+    "messageItemList": [
+      {
+        "button": {
+          "id": "5d6f912d-1c2e-43d9-a448-6119f61a3654",
+          "text": "Base Harvest Prices",
+          "action": "External",
+          "link": "https://7togkmc.my.id/bursa",
+          "description": "About 3x higher, plus 4 newly sellable crops"
+        },
+        "image": {
+          "id": "006d8e40-3659-4de5-bf5e-2b95d245ac2d",
+          "url": "https://raw.githubusercontent.com/NexCaise/MinsaNews/main/3.15.0/prices.png",
+          "imageSize": {
+            "height": 450,
+            "width": 450
+          }
+        }
+      },
+      {
+        "button": {
+          "id": "13067630-d2e8-499a-bad3-73e4929041de",
+          "text": "Stock-like Prices",
+          "action": "External",
+          "link": "https://7togkmc.my.id/bursa",
+          "description": "Follows the market, never below 60% of base"
+        },
+        "image": {
+          "id": "7bf50b75-3c18-43f7-99c3-b65aeb1e83aa",
+          "url": "https://raw.githubusercontent.com/NexCaise/MinsaNews/main/3.15.0/stable_prices.png",
+          "imageSize": {
+            "height": 450,
+            "width": 450
+          }
+        }
+      },
+      {
+        "button": {
+          "id": "ed17b0ba-152a-437d-b47d-849b61236535",
+          "text": "Royal Demand Events",
+          "action": "External",
+          "link": "https://7togkmc.my.id/bursa",
+          "description": "Every 1-2 hours, up to +60% for 25-60 min"
+        },
+        "image": {
+          "id": "f58eb9b2-883e-4a39-8896-6244d5c15d48",
+          "url": "https://raw.githubusercontent.com/NexCaise/MinsaNews/main/3.15.0/royal_events.png",
+          "imageSize": {
+            "height": 450,
+            "width": 450
+          }
+        }
+      },
+      {
+        "button": {
+          "id": "e2d175fa-3863-4f90-a1a0-d8600bef6a28",
+          "text": "Farm IPO Event",
+          "action": "External",
+          "link": "https://7togkmc.my.id/bursa",
+          "description": "Coming soon: x1.4-1.8 prices + Juragan Tani rank"
+        },
+        "image": {
+          "id": "ccb46e10-c173-4086-aa88-a7051c72829c",
+          "url": "https://raw.githubusercontent.com/NexCaise/MinsaNews/main/3.15.0/farm_ipo.png",
+          "imageSize": {
+            "height": 450,
+            "width": 450
+          }
+        }
+      },
+      {
+        "button": {
+          "id": "c15191f4-829c-4cc1-a0b2-873051d7a70f",
+          "text": "How to Play",
+          "action": "External",
+          "link": "https://7togkmc.my.id/bursa",
+          "description": "/sell, /bursa and /update"
+        },
+        "image": {
+          "id": "4fbf3933-6070-4bb4-8f3b-c303f4d05b36",
+          "url": "https://raw.githubusercontent.com/NexCaise/MinsaNews/main/3.15.0/how_to_play.png",
+          "imageSize": {
+            "height": 450,
+            "width": 450
+          }
+        }
+      },
+      {
+        "button": {
+          "id": "23669967-4514-491d-931e-8a613d6bf337",
+          "text": "Live Market Chart",
+          "action": "External",
+          "link": "https://7togkmc.my.id/bursa",
+          "description": "7togkmc.my.id/bursa"
+        },
+        "image": {
+          "id": "b02a5fda-11a2-44eb-9f3f-7825f8b488df",
+          "url": "https://raw.githubusercontent.com/NexCaise/MinsaNews/main/3.15.0/live_chart.png",
+          "imageSize": {
+            "height": 450,
+            "width": 450
+          }
+        }
+      }
+    ]
   }
 }
